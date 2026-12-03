@@ -91,7 +91,7 @@ msgid "A high-performance **Markdown** processing library for **.NET**. Focused 
 msgstr "Egy nagy teljesítményű **Markdown** feldolgozó könyvtár **.NET**-hez. A bővíthetőségre és a sebességre összpontosítva."
 
 msgid "High-performance head tracking software for simulation games. Contributing to core architecture and hardware integration."
-msgstr "Egy átfogó IT eseménygyűjtő platform. A backend és a közösségi funkciók tervezése."
+msgstr "Nagy teljesítményű fejkövető szoftver szimulációs játékokhoz. Közreműködés az alaparchitektúra és a hardverintegráció fejlesztésében."
 
 msgid "A comprehensive IT event aggregator platform. Architecting the backend and community-driven features."
 msgstr "Egy átfogó IT eseménygyűjtő platform. A backend és a közösségi funkciók tervezése."
@@ -316,3 +316,201 @@ msgstr "Cloud‑native DevOps és CI/CD"
 
 msgid "Building reproducible environments and automated delivery pipelines. Emphasis on security, monitoring, and operational excellence for critical systems."
 msgstr "Reprodukálható környezetek és automatizált szállítási folyamatok kiépítése. Kiemelt hangsúly a biztonságon, monitorozáson és az operatív kiválóságon kritikus rendszerek esetén."
+
+msgid "Toggle navigation"
+msgstr "Navigáció megnyitása vagy bezárása"
+
+msgid "Portfolio"
+msgstr "Portfólió"
+
+msgid "Explore my skills, experience, and education."
+msgstr "Fedezd fel szakmai ismereteimet, tapasztalataimat és tanulmányaimat."
+
+msgid "Software Developer, Web Development, Portfolio"
+msgstr "Szoftverfejlesztő, webfejlesztés, portfólió"
+
+msgid "Professional portfolio and CV"
+msgstr "Szakmai portfólió és önéletrajz"
+
+msgid "Professional Curriculum Vitae"
+msgstr "Szakmai önéletrajz"
+
+msgid "Profile Image"
+msgstr "Profilkép"
+
+msgid "Get it on GNOME Extensions"
+msgstr "Elérhető a GNOME Extensions oldalán"
+
+msgid "Kernel"
+msgstr "Kernel"
+
+msgid "Shell"
+msgstr "Parancsértelmező"
+
+msgid "Role"
+msgstr "Szerepkör"
+
+msgid "Status"
+msgstr "Állapot"
+
+msgid "Discovery"
+msgstr "Felmérés"
+
+msgid "Architecture"
+msgstr "Architektúra"
+
+msgid "Execution"
+msgstr "Megvalósítás"
+
+msgid "Get in touch with"
+msgstr "Elérhetőségek:"
+
+msgid "Phone, email, Matrix, and VCF download."
+msgstr "Telefon, e-mail, Matrix és VCF-letöltés."
+
+msgid "Strategic software engineering for complex ecosystems — explore solutions: ERP, Legacy Integration, Web, Data, DevOps."
+msgstr "Stratégiai szoftvermérnöki támogatás összetett ökoszisztémákhoz — ERP-, legacyintegrációs, webes, adat- és DevOps-megoldások."
+
+msgid "404 — Page Not Found"
+msgstr "404 — Az oldal nem található"
+
+msgid "Page not found"
+msgstr "Az oldal nem található"
+
+msgid "The page you’re looking for may have been moved, deleted, or never existed."
+msgstr "A keresett oldal lehet, hogy áthelyezésre került, törölték, vagy soha nem is létezett."
+
+msgid "Published Odoo modules"
+msgstr "Közzétett Odoo-modulok"
+
+msgid "Practical add-ons for notifications, inventory workflows, and a more helpful interface."
+msgstr "Gyakorlati bővítmények értesítésekhez, készletkezelési munkafolyamatokhoz és informatívabb felülethez."
+
+msgid "Browse all Odoo Apps"
+msgstr "Összes Odoo-modul megtekintése"
+
+msgid "Odoo modules"
+msgstr "Odoo-modulok"
+
+msgid "Explore the modules"
+msgstr "Modulok megtekintése"
+
+msgid "A selection of my published Odoo modules, with details from their Odoo Apps listings."
+msgstr "Válogatás az Odoo Apps felületén közzétett moduljaimból, az adatlapokon szereplő részletekkel."
+
+msgid "Descriptions, versions, licenses, and images are based on the linked Odoo Apps listings."
+msgstr "A leírások, verziók, licencek és képek a hivatkozott Odoo Apps-adatlapok alapján jelennek meg."
+
+msgid "Module details can change; check the original listings for the latest information."
+msgstr "A modulok adatai változhatnak; a legfrissebb információkért nézd meg az eredeti adatlapokat."
+
+msgid "View on Odoo Apps"
+msgstr "Megtekintés az Odoo Apps oldalán"
+
+msgid "Odoo versions"
+msgstr "Odoo-verziók"
+
+msgid "License"
+msgstr "Licenc"
+
+msgid "Features"
+msgstr "Funkciók"
+
+msgid "ntfy.sh Push Notifications"
+msgstr "ntfy.sh push értesítések"
+
+msgid "Integrate Odoo with ntfy.sh for fast, privacy-first push notifications with automatic user subscriptions and background delivery."
+msgstr "Az Odoo és az ntfy.sh integrálása gyors, adatvédelem-központú push értesítésekhez, automatikus felhasználói feliratkozással és háttérben történő kézbesítéssel."
+
+msgid "Zero-configuration user onboarding."
+msgstr "Felhasználók beállítás nélküli beléptetése."
+
+msgid "High-priority push delivery."
+msgstr "Magas prioritású push értesítések kézbesítése."
+
+msgid "Markdown-capable branded notifications."
+msgstr "Markdown-formázást támogató, arculathoz illő értesítések."
+
+msgid "Secure topic generation per user and database."
+msgstr "Biztonságos témagenerálás felhasználónként és adatbázisonként."
+
+msgid "Stock Picking Note Templates"
+msgstr "Készletmozgási megjegyzéssablonok"
+
+msgid "Reusable note templates for Inventory operations in Odoo."
+msgstr "Újrafelhasználható megjegyzéssablonok az Odoo készletkezelési műveleteihez."
+
+msgid "This module adds reusable note templates for stock pickings, so warehouse users can apply standard text to delivery orders, receipts, and internal transfers without rewriting the same message every time. It is a lightweight Inventory-focused addon designed for fast daily use and easy future expansion."
+msgstr "A modul újrafelhasználható megjegyzéssablonokat ad a készletmozgásokhoz, így a raktári felhasználók szabványos szöveget alkalmazhatnak a szállítólevelekhez, bevételekhez és belső áthelyezésekhez anélkül, hogy minden alkalommal újra kellene írniuk. Könnyű, készletkezelésre összpontosító kiegészítő, amelyet gyors napi használatra és későbbi bővíthetőségre terveztek."
+
+msgid "Create predefined note templates."
+msgstr "Előre meghatározott megjegyzéssablonok létrehozása."
+
+msgid "Restrict templates to selected operation types."
+msgstr "Sablonok korlátozása kiválasztott művelettípusokra."
+
+msgid "Support company-specific templates."
+msgstr "Vállalatspecifikus sablonok támogatása."
+
+msgid "Automatically fill the picking note when a template is selected."
+msgstr "A mozgás megjegyzésének automatikus kitöltése sablonválasztáskor."
+
+msgid "Use HTML content in notes."
+msgstr "HTML-tartalom használata a megjegyzésekben."
+
+msgid "Web Model Help"
+msgstr "Webes modellsúgó"
+
+msgid "Add HTML help content to any Odoo model and display it as a button."
+msgstr "HTML súgótartalom hozzáadása bármely Odoo-modellhez, amely gombként jeleníthető meg."
+
+msgid "Contextual help for your users, right where they need it."
+msgstr "Kontextuális segítség a felhasználóknak, ott, ahol szükségük van rá."
+
+msgid "Define help content at the Model level."
+msgstr "Súgótartalom meghatározása modell szinten."
+
+msgid "Rich HTML support for formatting, links, and images."
+msgstr "Formázást, hivatkozásokat és képeket támogató, gazdag HTML-tartalom."
+
+msgid "Web View Refresh"
+msgstr "Webes nézetfrissítés"
+
+msgid "Adds a dedicated refresh button to all views for easy data reloading."
+msgstr "Külön frissítésgomb hozzáadása az összes nézethez az adatok egyszerű újratöltéséhez."
+
+msgid "Quickly reload your data with a single click, with built-in dirty record protection."
+msgstr "Adatok gyors újratöltése egyetlen kattintással, a módosított rekordok beépített védelmével."
+
+msgid "Dedicated refresh button in the Control Panel."
+msgstr "Külön frissítésgomb a vezérlőpanelen."
+
+msgid "Prompts to save or discard changes when the record is modified (dirty)."
+msgstr "Módosított rekord esetén felajánlja a változtatások mentését vagy elvetését."
+
+msgid "Consistent placement next to view switcher buttons."
+msgstr "Következetesen, a nézetváltó gombok mellett jelenik meg."
+
+msgid "Works across all view types (List, Form, Kanban, etc.)."
+msgstr "Minden nézettípussal működik (lista, űrlap, Kanban stb.)."
+
+msgid "Web Always Show All View"
+msgstr "Minden nézet megjelenítése"
+
+msgid "Keep view switcher buttons visible even with a single view."
+msgstr "A nézetváltó gombok megjelenítése akkor is, ha csak egy nézet érhető el."
+
+msgid "Improve navigation and refresh capability by always showing the view buttons."
+msgstr "A navigáció és a frissítési lehetőség javítása a nézetgombok folyamatos megjelenítésével."
+
+msgid "View switcher buttons are always displayed, regardless of the number of views."
+msgstr "A nézetváltó gombok a nézetek számától függetlenül mindig láthatók."
+
+msgid "Allows users to refresh the current view by clicking the active view icon."
+msgstr "Az aktív nézet ikonjára kattintva frissíthető az aktuális nézet."
+
+msgid "Consistent UI across different Odoo actions."
+msgstr "Egységes kezelőfelületet biztosít a különböző Odoo-műveletekben."
+
+msgid "Works seamlessly with Odoo 19 web client."
+msgstr "Zökkenőmentesen működik az Odoo 19 webes kliensével."

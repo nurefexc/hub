@@ -64,17 +64,6 @@ async function runTerminal() {
         await new Promise(resolve => setTimeout(resolve, 500));
     }
 
-    // Item 5
-    const out5 = document.getElementById('out-5');
-    if (out5) {
-        out5.style.display = 'block';
-        await typeCommand('cmd-5', 'cat projects/opentrack.md');
-        const res5 = document.getElementById('res-5');
-        if (res5) res5.style.display = 'block';
-        body.scrollTop = body.scrollHeight;
-        await new Promise(resolve => setTimeout(resolve, 500));
-    }
-
     // Item 10 - Non-Profit Project
     const out10 = document.getElementById('out-10');
     if (out10) {
@@ -115,6 +104,17 @@ async function runTerminal() {
         await typeCommand('cmd-12', 'cat projects/matrix-status.md');
         const res12 = document.getElementById('res-12');
         if (res12) res12.style.display = 'block';
+        body.scrollTop = body.scrollHeight;
+        await new Promise(resolve => setTimeout(resolve, 500));
+    }
+
+    // Item 13 - Odoo Apps
+    const out13 = document.getElementById('out-13');
+    if (out13) {
+        out13.style.display = 'block';
+        await typeCommand('cmd-13', 'ls odoo-apps/');
+        const res13 = document.getElementById('res-13');
+        if (res13) res13.style.display = 'block';
         body.scrollTop = body.scrollHeight;
         await new Promise(resolve => setTimeout(resolve, 500));
     }

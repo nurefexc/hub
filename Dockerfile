@@ -1,5 +1,5 @@
 # Use an official Python runtime as a parent image
-FROM python:3.11-bullseye
+FROM python:3.11-bookworm
 
 # Install system dependencies for pdfkit (wkhtmltopdf)
 RUN apt-get update && apt-get install -y \

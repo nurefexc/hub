@@ -1,5 +1,5 @@
 <div class="top-nav">
-    <button class="nav-toggle" aria-label="Toggle navigation" aria-controls="nav-menu" aria-expanded="false">
+    <button class="nav-toggle" aria-label="{{ _('Toggle navigation') }}" aria-controls="nav-menu" aria-expanded="false">
         <i class="fas fa-bars"></i>
     </button>
     <div class="nav-links" id="nav-menu">
@@ -11,6 +11,9 @@
         </a>
         <a href="/solutions?lang={{ lang }}" class="static-cv-link" title="{{ _('Solutions') }}">
             <i class="fas fa-briefcase"></i> <span>{{ _('Solutions') }}</span>
+        </a>
+        <a href="/odoo-apps?lang={{ lang }}" class="static-cv-link" title="{{ _('Odoo modules') }}">
+            <i class="fas fa-cubes"></i> <span>{{ _('Odoo modules') }}</span>
         </a>
         <a href="/contact?lang={{ lang }}" class="static-cv-link" title="{{ _('Contact') }}">
             <i class="fas fa-envelope"></i> <span>{{ _('Contact') }}</span>

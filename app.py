@@ -105,6 +105,10 @@ def index():
     data = get_all_data()
     return render_template('index.html', **data)
 
+@app.route('/favicon.ico')
+def favicon():
+    return send_file(os.path.join(app.static_folder, 'favicon.ico'), mimetype='image/vnd.microsoft.icon')
+
 @app.route('/contact.vcf')
 def contact_vcf():
     data = load_json('personal')
@@ -123,6 +127,12 @@ def solutions():
     offerings = load_solutions()
     data = get_all_data()
     return render_template('solutions.html', offerings=offerings, **data)
+
+@app.route('/odoo-apps')
+def odoo_apps():
+    data = get_all_data()
+    data['modules'] = load_json('odoo_apps').get('modules', [])
+    return render_template('odoo_apps.html', **data)
 
 @app.route('/cv')
 def cv():
@@ -181,7 +191,7 @@ def inject_translate():
 def sitemap():
     host = 'https://nurefexc.com'
     langs = ['en', 'hu']
-    paths = ['/', '/cv', '/contact', '/solutions', '/contact.vcf']
+    paths = ['/', '/cv', '/contact', '/solutions', '/odoo-apps', '/contact.vcf']
 
     urlset_items = []
     for lang in langs:
@@ -210,6 +220,11 @@ Allow: /
 Sitemap: {host}/sitemap.xml
 """
     return Response(content, mimetype='text/plain')
+
+@app.errorhandler(404)
+def page_not_found(error):
+    data = get_all_data()
+    return render_template('404.html', **data), 404
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000)

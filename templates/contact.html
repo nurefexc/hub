@@ -26,6 +26,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}">
+    {% include 'favicon.html' %}
 
     <style>
         :root {
@@ -81,9 +82,6 @@
             box-shadow: 0 10px 30px rgba(0,0,0,0.5);
         }
 
-        /* Ensure focusing the card doesn't hide under fixed header */
-        #contact-card { scroll-margin-top: 96px; }
-
         .phonebook-header {
             padding: 2.5rem 1.5rem;
             text-align: center;
@@ -109,9 +107,10 @@
 
         .phonebook-header h1 {
             color: var(--text-bright);
-            font-size: 1.75rem;
+            font-size: clamp(1.4rem, 7vw, 1.75rem);
             margin: 0 0 0.5rem 0;
             font-weight: 800;
+            overflow-wrap: anywhere;
         }
 
         .phonebook-subtitle {
@@ -120,6 +119,7 @@
             margin: 0;
             font-family: 'Fira Code', monospace;
             font-weight: 500;
+            overflow-wrap: anywhere;
         }
 
         /* Gyorsgombok (Action Buttons) */
@@ -195,7 +195,7 @@
             text-decoration: none;
             font-size: 1rem;
             font-weight: 500;
-            word-break: break-all;
+            overflow-wrap: anywhere;
         }
 
         .info-value a:hover {
@@ -206,10 +206,12 @@
         /* Responsive */
         @media (max-width: 600px) {
             body { padding-top: 72px; } /* a kicsi fejlécre igazított top padding mobilon */
-            .contact-container { padding: 1rem; margin-top: 0.5rem; min-height: calc(100dvh - 120px); }
+            .contact-container { width: 100%; padding: 0.75rem; margin-top: 0.5rem; margin-bottom: 2rem; min-height: auto; }
             .phonebook-window { border-radius: 15px; border: none; box-shadow: none; }
-            .action-btn { width: 75px; }
+            .action-buttons { gap: 0.5rem; padding: 1rem 0.75rem; }
+            .action-btn { flex: 1 1 4rem; width: auto; min-width: 0; }
             .phonebook-header { padding: 2rem 1rem; }
+            .info-group { padding: 1rem; }
         }
     </style>
 </head>
@@ -221,7 +223,7 @@
             <i class="fas fa-arrow-left"></i> {{ _('Back to Terminal') }}
         </a>
 
-        <div class="phonebook-window" id="contact-card" tabindex="-1">
+        <div class="phonebook-window" id="contact-card">
             <div class="phonebook-header">
                 <div class="avatar-wrapper">
                     <img src="{{ url_for('static', filename=personal.profile_image) }}" alt="{{ personal.full_name }}" class="phonebook-avatar">
@@ -302,12 +304,5 @@
         </div>
     </main>
     {% include 'footer.html' %}
-    <script>
-      // Fókusz a kontakt kártyára betöltéskor
-      window.addEventListener('DOMContentLoaded', function(){
-        var card = document.getElementById('contact-card');
-        if(card) { card.focus({preventScroll:false}); }
-      });
-    </script>
 </body>
 </html>

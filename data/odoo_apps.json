@@ -1,0 +1,82 @@
+{
+  "modules": [
+    {
+      "title": "ntfy.sh Push Notifications",
+      "technical_name": "ntfy_push_core",
+      "summary": "Integrate Odoo with ntfy.sh for fast, privacy-first push notifications with automatic user subscriptions and background delivery.",
+      "features": [
+        "Zero-configuration user onboarding.",
+        "High-priority push delivery.",
+        "Markdown-capable branded notifications.",
+        "Secure topic generation per user and database."
+      ],
+      "versions": ["17.0", "18.0", "19.0"],
+      "license": "LGPL-3",
+      "image": "https://apps.odoocdn.com/apps/assets/19.0/ntfy_push_core/branding.png?428dee1",
+      "source_url": "https://apps.odoo.com/apps/modules/19.0/ntfy_push_core"
+    },
+    {
+      "title": "Stock Picking Note Templates",
+      "technical_name": "nurefexc_stock_picking_note_templates",
+      "summary": "Reusable note templates for Inventory operations in Odoo.",
+      "description": "This module adds reusable note templates for stock pickings, so warehouse users can apply standard text to delivery orders, receipts, and internal transfers without rewriting the same message every time. It is a lightweight Inventory-focused addon designed for fast daily use and easy future expansion.",
+      "features": [
+        "Create predefined note templates.",
+        "Restrict templates to selected operation types.",
+        "Support company-specific templates.",
+        "Automatically fill the picking note when a template is selected.",
+        "Use HTML content in notes."
+      ],
+      "versions": ["18.0", "19.0"],
+      "license": "LGPL-3",
+      "image": "https://apps.odoocdn.com/apps/assets/19.0/nurefexc_stock_picking_note_templates/branding.png?25db523",
+      "source_url": "https://apps.odoo.com/apps/modules/19.0/nurefexc_stock_picking_note_templates"
+    },
+    {
+      "title": "Web Model Help",
+      "technical_name": "nurefexc_web_model_help",
+      "summary": "Add HTML help content to any Odoo model and display it as a button.",
+      "description": "Contextual help for your users, right where they need it.",
+      "features": [
+        "Define help content at the Model level.",
+        "Rich HTML support for formatting, links, and images."
+      ],
+      "versions": ["18.0", "19.0"],
+      "license": "LGPL-3",
+      "image": "https://apps.odoocdn.com/apps/assets/19.0/nurefexc_web_model_help/branding.png?9ba6d69",
+      "source_url": "https://apps.odoo.com/apps/modules/19.0/nurefexc_web_model_help"
+    },
+    {
+      "title": "Web View Refresh",
+      "technical_name": "nurefexc_web_view_refresh",
+      "summary": "Adds a dedicated refresh button to all views for easy data reloading.",
+      "description": "Quickly reload your data with a single click, with built-in dirty record protection.",
+      "features": [
+        "Dedicated refresh button in the Control Panel.",
+        "Prompts to save or discard changes when the record is modified (dirty).",
+        "Consistent placement next to view switcher buttons.",
+        "Works across all view types (List, Form, Kanban, etc.)."
+      ],
+      "versions": ["18.0", "19.0"],
+      "license": "LGPL-3",
+      "image": "https://apps.odoocdn.com/apps/assets/19.0/nurefexc_web_view_refresh/branding.png?cf16b8e",
+      "source_url": "https://apps.odoo.com/apps/modules/19.0/nurefexc_web_view_refresh"
+    },
+    {
+      "title": "Web Always Show All View",
+      "technical_name": "nurefexc_web_always_show_all_view",
+      "summary": "Keep view switcher buttons visible even with a single view.",
+      "description": "Improve navigation and refresh capability by always showing the view buttons.",
+      "features": [
+        "View switcher buttons are always displayed, regardless of the number of views.",
+        "Allows users to refresh the current view by clicking the active view icon.",
+        "Consistent UI across different Odoo actions.",
+        "Works seamlessly with Odoo 19 web client."
+      ],
+      "versions": ["18.0", "19.0"],
+      "license": "LGPL-3",
+      "image": "https://apps.odoocdn.com/apps/assets/19.0/nurefexc_web_always_show_all_view/icon.png?15505d2",
+      "source_url": "https://apps.odoo.com/apps/modules/19.0/nurefexc_web_always_show_all_view"
+    }
+  ]
+}

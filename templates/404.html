@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ _('404 — Page Not Found') }} | {{ personal.full_name }}</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}">
+    {% include 'favicon.html' %}
+    <style>
+        body {
+            justify-content: center;
+            padding-top: 80px;
+        }
+
+        .not-found {
+            width: 100%;
+            max-width: 760px;
+            margin: 0 auto 2rem;
+        }
+
+        .not-found .terminal-body {
+            height: auto;
+            min-height: 320px;
+            max-height: none;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            overflow: visible;
+        }
+
+        .error-code {
+            margin: 0;
+            color: var(--primary-color);
+            font-size: clamp(4rem, 18vw, 8rem);
+            font-weight: 800;
+            line-height: 1;
+            text-shadow: 0 0 32px rgba(0, 255, 159, 0.25);
+        }
+
+        .not-found h1 {
+            margin: 1rem 0 0.5rem;
+            color: #f8fafc;
+            font-size: clamp(1.5rem, 5vw, 2rem);
+        }
+
+        .not-found-message {
+            max-width: 540px;
+            margin: 0 0 1.75rem;
+            color: var(--text-dim);
+            overflow-wrap: anywhere;
+        }
+
+        .home-link {
+            align-self: flex-start;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            padding: 0.75rem 1rem;
+            border: 1px solid rgba(0, 255, 159, 0.45);
+            border-radius: 6px;
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: background 0.2s, border-color 0.2s;
+        }
+
+        .home-link:hover,
+        .home-link:focus-visible {
+            border-color: var(--primary-color);
+            background: rgba(0, 255, 159, 0.08);
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 80px 16px 24px; }
+            .not-found .terminal-body { min-height: 280px; padding: 24px; }
+            .home-link { align-self: stretch; justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+    {% include 'header.html' %}
+
+    <main class="terminal-window not-found" aria-labelledby="not-found-title">
+        <div class="terminal-header">
+            <div class="terminal-title">
+                <i class="fas fa-terminal"></i>
+                <span>nurefexc@portfolio:~</span>
+            </div>
+            <div class="terminal-controls" aria-hidden="true">
+                <div class="control minimize"></div>
+                <div class="control maximize"></div>
+                <div class="control close"></div>
+            </div>
+        </div>
+        <div class="terminal-body">
+            <p class="error-code" aria-hidden="true">404</p>
+            <h1 id="not-found-title">{{ _('Page not found') }}</h1>
+            <p class="not-found-message">{{ _('The page you’re looking for may have been moved, deleted, or never existed.') }}</p>
+            <a href="{{ url_for('index', lang=lang) }}" class="home-link">
+                <i class="fas fa-arrow-left"></i> {{ _('Back to Home') }}
+            </a>
+        </div>
+    </main>
+
+    {% include 'footer.html' %}
+</body>
+</html>

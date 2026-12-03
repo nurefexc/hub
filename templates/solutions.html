@@ -26,6 +26,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}">
+    {% include 'favicon.html' %}
 
     <style>
         :root {
@@ -44,7 +45,7 @@
             background-color: var(--bg-dark);
             color: var(--text-main);
             margin: 0;
-            padding: 0;
+            padding: 80px 0 0;
             line-height: 1.6;
         }
 
@@ -73,12 +74,13 @@
             font-size: clamp(1rem, 4vw, 1.25rem);
             color: #8b949e;
             max-width: 800px;
+            overflow-wrap: anywhere;
         }
 
         /* Solutions Grid */
         .solutions-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
             gap: 1.5rem;
         }
 
@@ -87,6 +89,7 @@
             border: 1px solid var(--border-muted);
             border-radius: 12px;
             padding: 2rem;
+            min-width: 0;
             display: flex;
             flex-direction: column;
             transition: transform 0.2s, border-color 0.2s;
@@ -107,6 +110,7 @@
             font-size: 1.35rem;
             color: var(--text-bright);
             margin: 0 0 1rem 0;
+            overflow-wrap: anywhere;
         }
 
         .solution-card p {
@@ -114,6 +118,7 @@
             color: #8b949e;
             flex-grow: 1;
             margin-bottom: 1.5rem;
+            overflow-wrap: anywhere;
         }
 
         /* Tech Badges */
@@ -151,7 +156,7 @@
 
         .steps {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
             gap: 3rem;
         }
 
@@ -202,8 +207,6 @@
             .btn-primary { width: 100%; } /* Mobilon teljes szélesség a kényelmes kattintáshoz */
         }
         /* --- Mobile overflow fixes (session 2026-02-11) --- */
-        html, body { max-width: 100%; overflow-x: hidden; }
-        .solutions-grid { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
         .solution-card, .tech-list { min-width: 0; }
         @media (max-width: 360px) {
             .solutions-grid { grid-template-columns: 1fr; }
@@ -238,15 +241,15 @@
             <h2>{{ _('Operational Methodology') }}</h2>
             <div class="steps">
                 <div class="step-item">
-                    <span class="step-num">01. Discovery</span>
+                    <span class="step-num">01. {{ _('Discovery') }}</span>
                     <p>{{ _('Technical audit and deep-dive into the existing ecosystem.') }}</p>
                 </div>
                 <div class="step-item">
-                    <span class="step-num">02. Architecture</span>
+                    <span class="step-num">02. {{ _('Architecture') }}</span>
                     <p>{{ _('Designing robust, scalable, and documented solutions.') }}</p>
                 </div>
                 <div class="step-item">
-                    <span class="step-num">03. Execution</span>
+                    <span class="step-num">03. {{ _('Execution') }}</span>
                     <p>{{ _('Agile development with a focus on reliability and security.') }}</p>
                 </div>
             </div>

@@ -38,6 +38,12 @@ body {
 }
 
 @media screen and (max-width: 768px) {
+    .page {
+        width: 100%;
+        margin: 0 auto;
+        padding: 24px clamp(16px, 5vw, 32px);
+    }
+
     .cv-header {
         flex-direction: column-reverse;
         text-align: center;
@@ -46,6 +52,19 @@ body {
     
     .header-left {
         width: 100%;
+    }
+
+    .header-left h1 {
+        font-size: clamp(1.75rem, 8vw, 2rem);
+        overflow-wrap: anywhere;
+    }
+
+    .subtitle,
+    .b2b-cta,
+    .item-title,
+    .item-sub,
+    .item-desc {
+        overflow-wrap: anywhere;
     }
 
     .contact-grid {

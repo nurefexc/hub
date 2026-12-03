@@ -7,7 +7,7 @@ msgstr ""
 "Language: hu\n"
 
 msgid "Software Developer | ERP Solutions Contractor & Architect"
-msgstr "Szoftverfejlesztő | ERP megoldások kivitelezője és architektje"
+msgstr "Szoftverfejlesztő | ERP-rendszerek fejlesztése és tervezése"
 
 msgid "Hungary"
 msgstr "Magyarország"

@@ -3,23 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ personal.full_name }} - {{ personal.title }} | Portfolio</title>
-    <meta name="description" content="{{ personal.full_name }} - {{ personal.title }} portfolio. Check out my skills, experience and education.">
+    <title>{{ personal.full_name }} - {{ personal.title }} | {{ _('Portfolio') }}</title>
+    <meta name="description" content="{{ personal.full_name }} - {{ personal.title }}. {{ _('Explore my skills, experience, and education.') }}">
     <meta name="author" content="{{ personal.full_name }}">
-    <meta name="keywords" content="{{ personal.title }}, Software Developer, Web Development, Portfolio, {{ personal.full_name }}">
+    <meta name="keywords" content="{{ personal.title }}, {{ _('Software Developer, Web Development, Portfolio') }}, {{ personal.full_name }}">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="{{ request.url_root }}">
     <meta property="og:title" content="{{ personal.full_name }} - {{ personal.title }}">
-    <meta property="og:description" content="{{ personal.full_name }}'s professional portfolio and CV.">
+    <meta property="og:description" content="{{ personal.full_name }} — {{ _('Professional portfolio and CV') }}.">
     <meta property="og:image" content="{{ url_for('static', filename='android-chrome-512x512.png', _external=True) }}">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary">
     <meta property="twitter:url" content="{{ request.url_root }}">
     <meta property="twitter:title" content="{{ personal.full_name }} - {{ personal.title }}">
-    <meta property="twitter:description" content="{{ personal.full_name }}'s professional portfolio and CV.">
+    <meta property="twitter:description" content="{{ personal.full_name }} — {{ _('Professional portfolio and CV') }}.">
     <meta property="twitter:image" content="{{ url_for('static', filename='android-chrome-512x512.png', _external=True) }}">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,12 +28,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}">
 
-    <!-- Favicon -->
-    <link rel="apple-touch-icon" sizes="180x180" href="{{ url_for('static', filename='apple-touch-icon.png') }}">
-    <link rel="icon" type="image/png" sizes="32x32" href="{{ url_for('static', filename='favicon-32x32.png') }}">
-    <link rel="icon" type="image/png" sizes="16x16" href="{{ url_for('static', filename='favicon-16x16.png') }}">
-    <link rel="shortcut icon" href="{{ url_for('static', filename='favicon.ico') }}">
-    <link rel="manifest" href="{{ url_for('static', filename='site.webmanifest') }}">
+    {% include 'favicon.html' %}
 
     <!-- Canonical URL -->
     <link rel="canonical" href="https://nurefexc.com{{ request.path }}?lang={{ lang }}">
@@ -97,10 +92,10 @@
                 <ul class="info-list">
                     <li class="info-item"><span class="info-key">{{ personal.full_name }}</span>@<span class="info-key">freelance</span></li>
                     <li class="info-item">-----------------</li>
-                    <li class="info-item"><span class="info-key">Kernel</span>: {{ _('Linux (Fixed, no switching!)') }}</li>
-                    <li class="info-item"><span class="info-key">Shell</span>: <a href="https://github.com/nurefexc/env-craft" target="_blank" style="color: inherit; text-decoration: underline;">{{ _('zsh (env-craft)') }}</a></li>
-                    <li class="info-item"><span class="info-key">Role</span>: {{ personal.title }}</li>
-                    <li class="info-item"><span class="info-key">Status</span>: {{ _('Available for Projects (B2B)') }}</li>
+                    <li class="info-item"><span class="info-key">{{ _('Kernel') }}</span>: {{ _('Linux (Fixed, no switching!)') }}</li>
+                    <li class="info-item"><span class="info-key">{{ _('Shell') }}</span>: <a href="https://github.com/nurefexc/env-craft" target="_blank" style="color: inherit; text-decoration: underline;">{{ _('zsh (env-craft)') }}</a></li>
+                    <li class="info-item"><span class="info-key">{{ _('Role') }}</span>: {{ personal.title }}</li>
+                    <li class="info-item"><span class="info-key">{{ _('Status') }}</span>: {{ _('Available for Projects (B2B)') }}</li>
                     <li class="info-item"><span class="info-key">Matrix</span>: <a href="https://matrix.to/#/{{ personal.matrix }}" target="_blank" class="matrix-link"><i class="fas fa-paper-plane"></i> {{ personal.matrix }}</a></li>
                     <li class="info-item"><span class="info-key">Website</span>: <a href="https://{{ personal.website }}" target="_blank" style="color: inherit; text-decoration: underline;"><i class="fas fa-globe"></i> https://{{ personal.website }}</a></li>
                 </ul>
@@ -127,27 +122,6 @@
                     </span>
                     {% endfor %}
                 {% endfor %}
-            </div>
-        </div>
-        <div class="output" id="out-5">
-            <span class="prompt">nurefexc@freelance</span> <span class="prompt-dir">~/portfolio</span> <span class="prompt-git"> main</span> <span class="prompt-symbol">❯</span> <span class="command" id="cmd-5"></span><br>
-            <div id="res-5" style="display: none; margin-top: 10px;">
-                <div class="project-box">
-                    <div class="project-header">
-                        <i class="fas fa-calendar-alt"></i> <strong>opentrack.dev</strong> - {{ _('Proprietary R&D Project') }}
-                    </div>
-                    <div class="project-desc">
-                        {{ _('A comprehensive IT event aggregator platform. Architecting the backend and community-driven features.') }}
-                    </div>
-                    <div style="display: flex; gap: 10px; flex-wrap: wrap;">
-                        <a href="https://opentrack.dev" target="_blank" class="project-link">
-                            <i class="fas fa-external-link-alt"></i> {{ _('Visit Website') }}
-                        </a>
-                        <a href="https://github.com/Open-Track-Dev" target="_blank" class="project-link">
-                            <i class="fab fa-github"></i> {{ _('Source Code') }}
-                        </a>
-                    </div>
-                </div>
             </div>
         </div>
         <div class="output" id="out-10">
@@ -215,7 +189,28 @@
                             <i class="fab fa-github"></i> {{ _('Source Code') }}
                         </a>
                         <a href="https://extensions.gnome.org/extension/9328/matrix-status-monitor/" target="_blank" class="gnome-extension-button">
-                            <img src="https://raw.githubusercontent.com/eonpatapon/gnome-shell-extension-caffeine/master/resources/get_it_on_gnome_extensions.png" alt="Get it on GNOME Extensions">
+                            <img src="https://raw.githubusercontent.com/eonpatapon/gnome-shell-extension-caffeine/master/resources/get_it_on_gnome_extensions.png" alt="{{ _('Get it on GNOME Extensions') }}">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="output" id="out-13">
+            <span class="prompt">nurefexc@freelance</span> <span class="prompt-dir">~/portfolio</span> <span class="prompt-git"> main</span> <span class="prompt-symbol">❯</span> <span class="command" id="cmd-13"></span><br>
+            <div id="res-13" style="display: none; margin-top: 10px;">
+                <div class="project-box">
+                    <div class="project-header">
+                        <i class="fas fa-cubes"></i> <strong>Odoo Apps</strong> - {{ _('Published Odoo modules') }}
+                    </div>
+                    <div class="project-desc">
+                        {{ _('Practical add-ons for notifications, inventory workflows, and a more helpful interface.') }}
+                    </div>
+                    <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                        <a href="/odoo-apps?lang={{ lang }}" class="project-link">
+                            <i class="fas fa-cubes"></i> {{ _('Explore the modules') }}
+                        </a>
+                        <a href="https://apps.odoo.com/apps/browse?repo_maintainer_id=1176574" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> {{ _('Browse all Odoo Apps') }}
                         </a>
                     </div>
                 </div>
